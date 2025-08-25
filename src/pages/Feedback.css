@@ -1,0 +1,25 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.feedback-bg {
+  background-image: url('https://images.unsplash.com/photo-1522202195465-df8a5f1c8c2d'); /* Replace with relevant image */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.feedback-overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* dark overlay for readability */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.feedback-heading {
+  font-size: 2rem;
+  text-align: center;
+}

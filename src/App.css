@@ -1,0 +1,30 @@
+/* Theming */
+.hero-section {
+  position: relative;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-section > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-warning {
+  background-color: #ff9f1a;
+  border-color: #ff9f1a;
+}
+
+.btn-info {
+  background-color: #00b8b8;
+  border-color: #00b8b8;
+}
+
+footer a:hover {
+  opacity: 0.85;
+}
